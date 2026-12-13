@@ -3,7 +3,7 @@
 
 package:
   name: r-duckplyr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7cae0967602aea89554c5acc52c729f1bade09eaf9a021735feef62247070400
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
